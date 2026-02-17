@@ -1,4 +1,4 @@
-# Large datasets
+# Large datasets and generated files
 arxiv-metadata-oai-snapshot.json
 processed_data/
 faiss_index/
@@ -10,6 +10,3 @@ __pycache__/
 # Virtual environment
 venv/
 
-# OS files
-.DS_Store
-Thumbs.db
