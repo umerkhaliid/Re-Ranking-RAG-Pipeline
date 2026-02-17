@@ -7,6 +7,8 @@ The pipeline uses:
 - **Cross-Encoder re-ranking** for high-precision final results (Top-3)
 - **Streamlit UI** for interactive querying
 - **Evaluation suite** using IR metrics (Recall@K, Precision@K, NDCG@K, MRR)
+- Large datasets and FAISS index files are excluded from the repository due to GitHub size limits.
+Run preprocessing + indexing scripts locally to regenerate them.
 
 ---
 
